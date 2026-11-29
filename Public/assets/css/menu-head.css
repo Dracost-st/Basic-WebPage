@@ -1,0 +1,110 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+/* CABECERA */
+
+header {
+    background: linear-gradient(135deg, #4d8be8, #749ef3);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h3{
+    margin: 0;
+    font-size: 1.4rem;
+    color: rgb(0, 0, 0);
+   
+}
+
+.logo{
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+
+.navbar{
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.logo img{
+    height: 75px;
+    margin-right: 23px;
+}
+
+
+/* MENU */
+
+.menu{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+
+
+
+
+
+
+
+nav a{
+    font-weight: 600;
+    padding-right: 10px;
+
+   
+}   
+
+nav a:hover{
+    color: rgb(255, 255, 255);
+    transition: 0.5s;
+}   
+
+@media (max-width: 768px) {
+   
+    .header-container{
+        flex-direction: column;
+    }
+
+    .menu{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo {
+        margin-bottom: 10px;
+    }
+
+    nav {
+        width: 100%;
+        text-align: center;
+        padding: 10px 0px;
+    }
+
+    nav a {
+        display: block;
+        padding: 10px 0;
+    }
+     
+
+}
+
+
